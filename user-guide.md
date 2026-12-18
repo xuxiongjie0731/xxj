@@ -67,7 +67,7 @@ You have completed the task when all of the following are true:
 - The test repository is selected as the active workspace.
 - The session composer is available after workspace selection.
 - The agent returns a summary and identifies the repository's main packages or directories.
-- At least one named package or directory matches the selected workspace.
+- At least one named package or directory matches a folder you can open in the selected workspace, and its description is accurate.
 - You have reviewed any approval request and have not approved an unnecessary file edit.
 
 ### Troubleshooting
@@ -82,4 +82,4 @@ You have completed the task when all of the following are true:
 
 ## Reference
 
-The workspace and task steps are based on the [official DeepSeek Harness Web UI guide](https://deepseek-harness.github.io/deepseek-harness/en/guide/quickstart). Product labels and commands were checked against that guide on 18 December 2026; task results still need to be verified in your own workspace.
+The workspace and task steps are based on the [official DeepSeek Harness Web UI guide](https://deepseek-harness.github.io/deepseek-harness/en/guide/quickstart). Product labels and commands were checked against that guide ; task results still need to be verified in your own workspace.
