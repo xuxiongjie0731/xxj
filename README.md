@@ -74,10 +74,14 @@ These tasks form one continuous first-use workflow: prepare the product, then co
 
 I will use a Markdown editor to write and preview the documentation, and GitHub to store versions, review changes, and share the project. Screenshots and short captions will show the relevant Web UI controls, while relative links will connect the documents and images. I may use AI to suggest clearer wording, but I will verify every command, UI label, link, and task result against the product before accepting a change.
 
-## Quick-start guide
+## Guides
 
-[Start DeepSeek Harness Web UI and configure a DeepSeek model](quick-start.md) is the Session 5 guide for the first core task.
+- [Quick start](quick-start.md) — start the Web UI and configure a DeepSeek model.
+- [User guide](user-guide.md) — choose a workspace and run a repository-summary task.
 
+## Earlier practice
+
+The earlier tutorial is preserved at [practice/github-repository-guide.md](practice/github-repository-guide.md).
 
 ## Official references
 
