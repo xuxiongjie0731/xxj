@@ -78,9 +78,6 @@ I will use a Markdown editor to write and preview the documentation, and GitHub 
 
 [Start DeepSeek Harness Web UI and configure a DeepSeek model](quick-start.md) is the Session 5 guide for the first core task.
 
-## Earlier practice
-
-The earlier tutorial is preserved at [practice/github-repository-guide.md](practice/github-repository-guide.md).
 
 ## Official references
 
