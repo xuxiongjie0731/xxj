@@ -71,7 +71,4 @@ These tasks form one continuous first-use workflow: prepare the product, then co
 - **Revision:** Record accepted changes, unresolved facts, and the checks performed after each revision.
 
 
-- [DeepSeek Harness repository](https://github.com/deepseek-ai/deepseek-harness)
-- [Official Web UI guide](https://deepseek-harness.github.io/deepseek-harness/en/guide/quickstart)
 
-Product facts and interface labels in this proposal were checked against these sources on 18 December 2026.
