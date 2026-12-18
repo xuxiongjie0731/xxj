@@ -50,17 +50,17 @@ These tasks form one continuous first-use workflow: prepare the product, then co
 
 ## Document plan
 
-| File or directory                     | Planned content                                                                               | Milestone                          |
-| ------------------------------------- | --------------------------------------------------------------------------------------------- | ---------------------------------- |
-| `README.md`                           | Product, reader, task scope, proposal, document plan, and tool rationale                      | Session 4                          |
-| `practice/github-repository-guide.md` | Safe copy of the earlier GitHub practice tutorial                                             | Session 4                          |
-| `quick-start.md`                      | Task 1: start the Web UI and configure a DeepSeek model                                       | Session 5                          |
-| `user-guide.md`                       | Task 2: choose a workspace, run the summary task, and interpret the result                    | Session 6                          |
-| `assets/`                             | Cropped, purpose-driven screenshots with consistent filenames and relative links              | Sessions 5–8                       |
-| `faq.md`                              | Problems such as an unavailable composer, missing model configuration, and approval questions | Session 7                          |
-| `review-report.md`                    | Peer feedback, formatting checks, link checks, and observed task-test results                 | Session 7                          |
-| `AGENTS.md`                           | Constraints for AI-assisted revision: preserve scope, commands, and verified UI labels        | Session 8                          |
-| Final package                         | AI-assisted revision, repeated task testing, and all source files                             | Session 8; submit before Session 9 |
+| File or directory | Planned content | Milestone |
+|---|---|---|
+| `README.md` | Product, reader, task scope, proposal, document plan, and tool rationale | Session 4 |
+| `practice/github-repository-guide.md` | Safe copy of the earlier GitHub practice tutorial | Session 4 |
+| `quick-start.md` | Task 1: start the Web UI and configure a DeepSeek model | Session 5 |
+| `user-guide.md` | Task 2: choose a workspace, run the summary task, and interpret the result | Session 6 |
+| `assets/` | Cropped, purpose-driven screenshots with consistent filenames and relative links | Sessions 5–8 |
+| `faq.md` | Problems such as an unavailable composer, missing model configuration, and approval questions | Session 7 |
+| `review-report.md` | Peer feedback, formatting checks, link checks, and observed task-test results | Session 7 |
+| `AGENTS.md` | Constraints for AI-assisted revision: preserve scope, commands, and verified UI labels | Session 8 |
+| Final package | AI-assisted revision, repeated task testing, and all source files | Session 8; submit before Session 9 |
 
 ## Verification plan
 
@@ -70,5 +70,25 @@ These tasks form one continuous first-use workflow: prepare the product, then co
 - **Evidence:** Capture only screenshots that answer a specific reader question, and hide credentials or private paths.
 - **Revision:** Record accepted changes, unresolved facts, and the checks performed after each revision.
 
+## Tool choice
 
+I will use a Markdown editor to write and preview the documentation, and GitHub to store versions, review changes, and share the project. Screenshots and short captions will show the relevant Web UI controls, while relative links will connect the documents and images. I may use AI to suggest clearer wording, but I will verify every command, UI label, link, and task result against the product before accepting a change.
 
+## Quick-start guide
+
+[Start DeepSeek Harness Web UI and configure a DeepSeek model](quick-start.md) is the Session 5 guide for the first core task.
+
+## Earlier practice
+
+The earlier tutorial is preserved at [practice/github-repository-guide.md](practice/github-repository-guide.md).
+
+## Official references
+
+- [DeepSeek Harness repository](https://github.com/deepseek-ai/deepseek-harness)
+- [Official Web UI guide](https://deepseek-harness.github.io/deepseek-harness/en/guide/quickstart)
+
+Product facts and interface labels in this proposal were checked against these sources on 18 December 2026.
+
+## Reference note
+
+Reference: [GitHub Hello World tutorial](https://docs.github.com/en/get-started/using-github/hello-world). I placed prerequisites before the numbered steps and added a success check so readers can confirm the result.
