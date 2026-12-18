@@ -70,15 +70,6 @@ These tasks form one continuous first-use workflow: prepare the product, then co
 - **Evidence:** Capture only screenshots that answer a specific reader question, and hide credentials or private paths.
 - **Revision:** Record accepted changes, unresolved facts, and the checks performed after each revision.
 
-## Tool choice
-
-I will use a Markdown editor to write and preview the documentation, and GitHub to store versions, review changes, and share the project. Screenshots and short captions will show the relevant Web UI controls, while relative links will connect the documents and images. I may use AI to suggest clearer wording, but I will verify every command, UI label, link, and task result against the product before accepting a change.
-
-## Earlier practice
-
-The earlier tutorial is preserved at [practice/github-repository-guide.md](practice/github-repository-guide.md).
-
-## Official references
 
 - [DeepSeek Harness repository](https://github.com/deepseek-ai/deepseek-harness)
 - [Official Web UI guide](https://deepseek-harness.github.io/deepseek-harness/en/guide/quickstart)
