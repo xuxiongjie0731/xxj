@@ -87,7 +87,7 @@ I will use a Markdown editor to write and preview the documentation, and GitHub 
 
 ## Earlier practice
 
-The earlier tutorial is preserved at [practice/github-repository-guide.md](practice/github-repository-guide.md).
+The earlier tutorial is preserved at [week2/github-repository-guide.md](week2/github-repository-guide.md).
 
 ## Official references
 
