@@ -78,6 +78,7 @@ I will use a Markdown editor to write and preview the documentation, and GitHub 
 
 - [Quick start](quick-start.md) — start the Web UI and configure a DeepSeek model.
 - [User guide](user-guide.md) — choose a workspace and run a repository-summary task.
+- [FAQ](faq.md)
 
 
 
