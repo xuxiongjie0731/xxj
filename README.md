@@ -1,6 +1,6 @@
 # DeepSeek Harness Web UI Documentation
 
-Session 4 individual project proposal
+Individual documentation project — Sessions 4–8
 
 ## Product and platform
 
@@ -58,7 +58,7 @@ These tasks form one continuous first-use workflow: prepare the product, then co
 | `user-guide.md` | Task 2: choose a workspace, run the summary task, and interpret the result | Session 6 |
 | `assets/` | Cropped, purpose-driven screenshots with consistent filenames and relative links | Sessions 5–8 |
 | `faq.md` | Problems such as an unavailable composer, missing model configuration, and approval questions | Session 7 |
-| `review-report.md` | Peer feedback, formatting checks, link checks, and observed task-test results | Session 7 |
+| `review-report.md` | Sources, revisions, peer feedback, PR evidence, task tests, and AI checks | Session 8 |
 | `AGENTS.md` | Constraints for AI-assisted revision: preserve scope, commands, and verified UI labels | Session 8 |
 | Final package | AI-assisted revision, repeated task testing, and all source files | Session 8; submit before Session 9 |
 
@@ -78,9 +78,16 @@ I will use a Markdown editor to write and preview the documentation, and GitHub 
 
 - [Quick start](quick-start.md) — start the Web UI and configure a DeepSeek model.
 - [User guide](user-guide.md) — choose a workspace and run a repository-summary task.
-- [FAQ](faq.md)
+- [FAQ](faq.md) — answers about startup, workspace selection, and model configuration.
 
+## Project records
 
+- [AI editing instructions](AGENTS.md)
+- [Review report](review-report.md)
+
+## Earlier practice
+
+The earlier tutorial is preserved at [practice/github-repository-guide.md](practice/github-repository-guide.md).
 
 ## Official references
 
