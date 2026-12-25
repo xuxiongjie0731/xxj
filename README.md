@@ -87,7 +87,7 @@ I will use a Markdown editor to write and preview the documentation, and GitHub 
 
 ## Earlier practice
 
-The earlier tutorial is preserved at (https://github.com/xuxiongjie0731/xxj/tree/main/week2%20task)
+The earlier tutorial is preserved at [week2](https://github.com/xuxiongjie0731/xxj/tree/main/week2%20task)
 
 ## Official references
 
